@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001671-blue)](https://doi.org/10.82901/nemar.nm001671)
+
 Raw continuous EEG from all 24 participants in Naturalistic Music EEG Dataset - Elgar (NMED-E), source version 3, converted from the 24 RawEEG MATLAB files to BrainVision.
 
 # Naturalistic Music EEG Dataset - Elgar (NMED-E)
