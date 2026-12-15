@@ -1,0 +1,30 @@
+{
+  "onset": {
+    "Description": "Time from recording start, using source DIN_1 row 2 in milliseconds.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Point event; duration is not supplied upstream.",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Event meanings from the source version-3 README.",
+    "Levels": {
+      "pinknoise": "Trigger 21: pink-noise baseline",
+      "intactmusic": "Trigger 22: intact Elgar excerpt",
+      "scrambledmusic": "Trigger 23: phase-scrambled control",
+      "audiotiming": "Trigger 128: hardware audio timing click",
+      "endintact": "Trigger 12: end of intact excerpt",
+      "endscrambled": "Trigger 13: end of control excerpt",
+      "rating": "Triggers 1-9: ordinal response key",
+      "breakexit": "Trigger 10: exit break screen",
+      "sessionkey": "Trigger 11: begin or end session"
+    }
+  },
+  "value": {
+    "Description": "Original DIN_1 trigger string; no response interpretation beyond source documentation."
+  },
+  "sample": {
+    "Description": "Source onset value at 1000 Hz."
+  }
+}

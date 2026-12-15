@@ -1,0 +1,2 @@
+1.0.0 2026-12-15
+  - Initial BrainVision conversion of all 24 raw EEG recordings from NMED-E version 3: https://purl.stanford.edu/pp371jh5722/version/3. Original events preserved; behavioral and undocumented physiological extras omitted.

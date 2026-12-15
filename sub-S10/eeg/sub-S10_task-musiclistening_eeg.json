@@ -1,0 +1,20 @@
+{
+  "TaskName": "musiclistening",
+  "TaskDescription": "Naturalistic listening to intact Elgar music and a phase-scrambled control, each preceded by pink noise; all intervals retained in one continuous recording.",
+  "SamplingFrequency": 1000.0,
+  "PowerLineFrequency": 60,
+  "SoftwareFilters": "n/a",
+  "EEGReference": "vertex (stored zero-valued E129 reference row)",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "EGI 128-channel net plus vertex reference row",
+  "EEGChannelCount": 129,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "RecordingDuration": 1211.412,
+  "RecordingType": "continuous",
+  "Manufacturer": "Electrical Geodesics, Inc.",
+  "ManufacturersModelName": "GES 300",
+  "ConversionNotes": "Source numeric values are retained without unit scaling. The deposited X matrix physical unit is not explicitly documented; units are n/a."
+}

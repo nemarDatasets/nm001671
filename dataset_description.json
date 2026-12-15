@@ -1,0 +1,27 @@
+{
+  "Name": "Naturalistic Music EEG Dataset - Elgar (NMED-E)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Kaneshiro, Blair",
+    "Nguyen, Duc T.",
+    "Norcia, Anthony M.",
+    "Dmochowski, Jacek P.",
+    "Berger, Jonathan"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.25740/pp371jh5722",
+      "URL": "https://purl.stanford.edu/pp371jh5722/version/3",
+      "Version": "3"
+    }
+  ],
+  "EthicsApprovals": [
+    "This research was approved by the Institutional Review Board of Stanford University (Protocol Number IRB-28863) ."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1111/ejn.16324"
+  ],
+  "Version": "1.0.0"
+}
