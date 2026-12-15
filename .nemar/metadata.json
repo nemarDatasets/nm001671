@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Naturalistic Music EEG Dataset - Elgar (NMED-E)",
+  "description": "Raw continuous 128-channel EEG (EGI GES 300, 1000 Hz) from 24 participants listening to an intact Elgar excerpt and a phase-scrambled control, each preceded by a pink-noise baseline. The dataset is a BrainVision/BIDS conversion of the source RawEEG MATLAB files and includes event markers for stimulus onsets and offsets, response keys, and breaks. It supports research on neural responses to naturalistic music and inter-subject correlation of engagement.",
+  "methods_description": "EEG was recorded with a 128-channel EGI GES 300 system, vertex-referenced, at 1000 Hz at a Stanford site. Participants heard an intact Elgar excerpt and a phase-scrambled control, each preceded by a pink-noise baseline, with rating breaks in between. Raw MATLAB recordings were converted to BrainVision as 32-bit floats, without filtering, resampling, rereferencing or artifact rejection.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Kaneshiro, Blair": {
       "orcid": "0000-0003-0364-6985",
@@ -21,6 +26,30 @@
     "Dmochowski, Jacek P.": {},
     "Berger, Jonathan": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "music listening"
+    },
+    {
+      "term": "naturalistic stimuli"
+    },
+    {
+      "term": "inter-subject correlation"
+    },
+    {
+      "term": "Music",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009146"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.25740/pp371jh5722",
@@ -43,14 +72,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Naturalistic Music EEG Dataset - Elgar (NMED-E)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "14.32 GB (25 files)"
   ],
@@ -61,33 +87,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "Raw continuous 128-channel EEG recorded from 24 participants listening to an excerpt of Elgar's music and a phase-scrambled control, each preceded by a pink-noise baseline. The BIDS conversion retains all 24 recordings, including one excluded from the original paper's analysis because of noise, in BrainVision format. It includes event markers for stimulus onsets and offsets, audio timing clicks and behavioral response keys, and was sampled at 1000 Hz with an EGI GES 300 system.",
-  "methods_description": "EEG was recorded with a 128-channel EGI GES 300 system with a vertex reference at 1000 Hz at Stanford. Participants listened to an intact Elgar excerpt and a phase-scrambled control, with pink-noise baselines and intervening rating breaks. Raw MATLAB files were converted to BrainVision with 32-bit float values and no filtering, resampling, rereferencing or artifact rejection.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "music listening"
-    },
-    {
-      "term": "naturalistic stimuli"
-    },
-    {
-      "term": "Music",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009146"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "inter-subject correlation"
-    }
-  ],
-  "source_hash": "c50d951c1b58c2f7f63416310ca5c2303ffc2569479251049475bd7315b6807d"
+  "source_hash": "c0bb6155efb013da0f7c42c02eecbfa972270276d8f9c2bdfcc980a01e390111"
 }
